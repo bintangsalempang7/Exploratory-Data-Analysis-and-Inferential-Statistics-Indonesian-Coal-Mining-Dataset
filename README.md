@@ -89,8 +89,3 @@ jupyter notebook EDA_Tambang_Batu_Bara_Indonesia_FINAL.ipynb
 
 Global Energy Monitor. *Global Coal Mine Tracker*. Diakses melalui OverWatts – Open Energy Atlas. Data tunduk pada lisensi dan ketentuan penggunaan dari penyedia aslinya.
 
-## Penulis
-
-- **Nama:** [isi nama lengkap]
-- **NIM:** [isi NIM]
-- **Kelas:** [isi kelas]
